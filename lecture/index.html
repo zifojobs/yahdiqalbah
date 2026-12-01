@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Lecture — Institut Yahdi Qalbah</title>
+<meta name="theme-color" content="#0D0B07">
+<link rel="icon" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lecture.css">
+</head>
+<body>
+
+<header class="haut">
+  <img src="../assets/logo.png" alt="Institut Yahdi Qalbah" width="56" height="24">
+  <div>
+    <h1>Lecture</h1>
+    <p>Le mot s’allume avec la voix. Touche un mot pour l’entendre.</p>
+  </div>
+</header>
+
+<main>
+  <div class="choix">
+    <label for="sel">Sourate</label>
+    <select id="sel" aria-label="Choisir une sourate"></select>
+  </div>
+
+  <h2 id="titre" class="titre"></h2>
+  <p id="msg" class="msg" role="status" aria-live="polite"></p>
+  <noscript><p class="msg">Cette page a besoin de JavaScript pour fonctionner.</p></noscript>
+
+  <div id="versets"></div>
+  <p class="pied">Récitation : Mahmoud Khalil Al-Husary (Muallim) · Texte et traduction : quran.com (Hamidullah).<br>Page d’entraînement réservée aux élèves de l’Institut.</p>
+</main>
+
+<div class="barre" role="group" aria-label="Commandes de lecture">
+  <div id="tour" class="tour" aria-live="polite"><span id="tour-txt">À toi de répéter…</span><i id="tour-barre"></i></div>
+  <div class="rang">
+    <button id="prec" class="btn" aria-label="Verset précédent">‹</button>
+    <button id="jouer" class="btn gros" aria-label="Lecture">▶</button>
+    <button id="suiv" class="btn" aria-label="Verset suivant">›</button>
+    <div class="groupe" id="g-vitesse" role="radiogroup" aria-label="Vitesse">
+      <button data-v="1" role="radio">1×</button>
+      <button data-v="0.75" role="radio">0,75×</button>
+      <button data-v="0.5" role="radio">0,5×</button>
+    </div>
+  </div>
+  <div class="rang">
+    <div class="groupe" id="g-mode" role="radiogroup" aria-label="Mode">
+      <button data-m="continu" role="radio">Continu</button>
+      <button data-m="boucle" role="radio">Boucle</button>
+      <button data-m="repetez" role="radio">Répétez</button>
+    </div>
+    <button id="btn-fr" class="btn texte" aria-pressed="true">Traduction</button>
+  </div>
+</div>
+
+<audio id="aud" preload="metadata"></audio>
+<script src="lecture.js"></script>
+</body>
+</html>

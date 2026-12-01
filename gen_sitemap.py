@@ -14,7 +14,8 @@ def git(*args):
     return subprocess.check_output(["git", "-C", str(RACINE), *args], text=True, encoding="utf-8").strip()
 
 
-pages = sorted(f for f in git("ls-files").split("\n") if f.endswith("index.html"))
+PRIVEES = ("lecture/",)  # pages d'entrainement privees (pilote eleves) : jamais dans le sitemap
+pages = sorted(f for f in git("ls-files").split("\n") if f.endswith("index.html") and not f.startswith(PRIVEES))
 lignes = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for f in pages:

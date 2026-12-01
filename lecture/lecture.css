@@ -1,0 +1,62 @@
+/* Lecteur de verset — Institut Yahdi Qalbah (pilote privé, lecture au téléphone).
+   Fond crème de lecture (charte : jamais #fff), encre et or du site. Aucune dépendance. */
+:root{
+  --encre:#0D0B07; --encre-2:#161209; --creme:#F5EEDF; --creme-2:#EDE3CD;
+  --or:#C9A962; --or-vif:#E8D5A3; --or-sombre:#8a7038; --muted:#6b6250; --line:rgba(138,112,56,.28);
+  --serif:'Cormorant Garamond',serif; --sans:'Plus Jakarta Sans',sans-serif; --ar:'Amiri',serif;
+  --barre:168px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--creme);color:var(--encre);font-family:var(--sans);font-weight:400;line-height:1.55;padding-bottom:calc(var(--barre) + env(safe-area-inset-bottom))}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or-sombre);outline-offset:2px}
+
+.haut{display:flex;align-items:center;gap:.9rem;background:var(--encre);color:var(--creme);padding:.8rem clamp(1rem,4vw,2rem);border-block-end:1px solid var(--line)}
+.haut img{border-radius:6px;flex:none}
+.haut h1{font-family:var(--serif);font-weight:600;font-size:1.35rem;line-height:1.1;letter-spacing:.02em}
+.haut p{font-size:.78rem;color:var(--or-vif);opacity:.9;line-height:1.35;margin-top:.15rem}
+
+main{max-width:760px;margin:0 auto;padding:1.1rem clamp(.9rem,4vw,1.5rem) 1rem}
+.choix{display:flex;align-items:center;gap:.7rem;margin-block-end:.9rem}
+.choix label{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--or-sombre);font-weight:600}
+.choix select{flex:1;min-width:0;background:#fff8e8;border:1px solid var(--line);border-radius:.7rem;padding:.6rem .8rem;font-size:1rem}
+.titre{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.2;margin-block:.3rem .2rem}
+.titre .ar{display:block;font-family:var(--ar);font-weight:700;font-size:2rem;line-height:1.7;margin-top:.1rem;direction:rtl;text-align:right}
+.msg{color:var(--or-sombre);font-size:.9rem;margin-block-end:.4rem}
+.msg:empty{display:none}
+
+/* un verset */
+.verset{padding:1rem .2rem 1rem;border-block-end:1px solid var(--line);scroll-margin-top:1rem;scroll-margin-bottom:calc(var(--barre) + 1.2rem);border-radius:.4rem;transition:background .25s}
+.verset.actif{background:rgba(201,169,98,.13)}
+.verset{display:grid;grid-template-columns:auto 1fr;column-gap:.7rem;align-items:start}
+.entete{grid-column:1;grid-row:1;padding-top:.95rem}
+.verset .ar{grid-column:2;grid-row:1}
+.verset .fr{grid-column:1 / -1;grid-row:2}
+.num{flex:none;min-width:2.1rem;height:2.1rem;border-radius:50%;border:1.5px solid var(--or-sombre);background:transparent;color:var(--or-sombre);font-weight:600;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0 .35rem}
+.verset.actif .num{background:var(--or-sombre);color:var(--creme)}
+.ar{font-family:var(--ar);font-size:clamp(1.95rem,7.4vw,2.55rem);line-height:2.35;direction:rtl;text-align:right;color:var(--encre);margin-block-start:.1rem;word-spacing:.05em}
+.mot{cursor:pointer;border-radius:.45rem;padding:.12rem .1rem;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s,color .12s}
+.mot.cur{background:rgba(201,169,98,.55);color:var(--encre);box-shadow:0 0 0 .1rem rgba(201,169,98,.55)}
+.fr{font-family:var(--serif);font-style:italic;font-size:1.18rem;line-height:1.4;color:#3b3427;margin-block-start:.2rem}
+body.sans-fr .fr{display:none}
+
+.pied{color:var(--muted);font-size:.78rem;margin-block:1.6rem .6rem;text-align:center;line-height:1.5}
+
+/* barre de commandes fixe en bas */
+.barre{position:fixed;inset-inline:0;bottom:0;z-index:20;background:var(--encre);color:var(--creme);padding:.55rem clamp(.7rem,3vw,1.2rem) calc(.6rem + env(safe-area-inset-bottom));border-block-start:1px solid rgba(201,169,98,.35);box-shadow:0 -8px 24px rgba(13,11,7,.25)}
+.rang{display:flex;align-items:center;justify-content:center;gap:.55rem;max-width:760px;margin:.3rem auto 0}
+.btn{min-width:2.9rem;height:2.9rem;border-radius:.8rem;border:1px solid rgba(201,169,98,.5);background:transparent;color:var(--or-vif);font-size:1.5rem;line-height:1;cursor:pointer}
+.btn.gros{min-width:4.2rem;background:var(--or);color:var(--encre);border-color:var(--or);font-size:1.4rem}
+.btn.texte{font-size:.82rem;font-weight:600;padding:0 .9rem;letter-spacing:.03em}
+.btn[aria-pressed="true"]{background:rgba(201,169,98,.22);color:var(--or-vif)}
+.btn[aria-pressed="false"]{opacity:.7}
+.groupe{display:inline-flex;border:1px solid rgba(201,169,98,.5);border-radius:.8rem;overflow:hidden}
+.groupe button{background:transparent;border:0;border-inline-end:1px solid rgba(201,169,98,.3);padding:.55rem .75rem;color:var(--or-vif);font-size:.82rem;font-weight:600;cursor:pointer;min-height:2.9rem}
+.groupe button:last-child{border-inline-end:0}
+.groupe button[aria-checked="true"]{background:var(--or);color:var(--encre)}
+.tour{display:none;position:relative;overflow:hidden;border-radius:.7rem;background:rgba(201,169,98,.16);color:var(--or-vif);font-weight:600;font-size:.92rem;text-align:center;padding:.5rem;max-width:760px;margin:0 auto}
+.tour.on{display:block}
+.tour i{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--or)}
+@media (max-width:380px){ .groupe button{padding:.55rem .55rem;font-size:.78rem} .rang{gap:.4rem} }
+@media (prefers-reduced-motion:reduce){ *{transition:none!important} html{scroll-behavior:auto} }

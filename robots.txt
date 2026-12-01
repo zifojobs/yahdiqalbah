@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /docs/
+Disallow: /lecture/
 Disallow: /test-hero-premium.html
 Disallow: /*.corps.html
 Disallow: /*.tpl
