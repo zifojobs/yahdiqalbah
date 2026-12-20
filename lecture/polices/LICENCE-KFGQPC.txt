@@ -1,0 +1,22 @@
+Polices du mushaf de Médine (QPC V2, p1.woff2 ... p604.woff2)
+King Fahd Glorious Quran Printing Complex (KFGQPC), Al-Madinah Al-Munawwarah.
+Fichiers recopiés tels quels, sans aucune modification, depuis static.qurancdn.com (quran.com).
+Ils servent uniquement à afficher le Coran sur cette page gratuite ; ils ne sont pas vendus.
+
+sura_names.woff2 : police des noms de sourates de quran.com (static.qurancdn.com), recopiée telle quelle.
+
+Texte de la licence du KFGQPC :
+
+ELECTRONIC END-USER LICENSE AGREEMENT
+
+By installing this Font You accept all the terms and conditions of this Agreement.
+
+Copyright (c) 2009 by King Fahd Glorious Quran Printing Complex (KFGQPC), Al-Madinah Munawarrah, Kingdom of Saudi Arabia. All Rights Reserved. The Font is owned by KFGQPC and its structure, organization and code are the valuable asset of KFGQPC. This Agreement does not grant you any intellectual property rights in the Font.
+
+Permission is hereby granted, Free of Cost, to any person obtaining a copy of this Font accompanying this license, the rights to Use, Copy, Distribute, subject to the following conditions:
+
+1. The Font Software cannot be Sold, Modified, Altered, Translated, Reverse Engineered, Decompiled, Disassembled, Reproduced or Attempted to discover the Source Code of this Font in no means.
+
+2. The Font Software is provided "AS IS", and KFGQPC makes no warranties as to its use or performance, fitness for a particular purpose. KFGQPC does not and cannot warrant the performance or results you may obtain by using the Font. In no event shall KFGQPC be liable for any Claims, Damages or other Liability, including any Damages, arising from, out of the use or inability to use the Font or from other dealings in the Font.
+
+Plus d'informations : https://fonts.qurancomplex.gov.sa/
