@@ -4,7 +4,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ICI = os.path.dirname(os.path.abspath(__file__)); CACHE = os.path.join(os.path.dirname(ICI), ".coran-cache", "lecture")
 ko = []; nv = nm = nseg = a_ecouter = 0
 for f in sorted(os.listdir(os.path.join(ICI, "data"))):
-    if f == "index.json": continue
+    if not (f[:3].isdigit() and f.endswith(".json")): continue          # index.json, mushaf.json, dossier pages/
     d = json.load(io.open(os.path.join(ICI, "data", f), encoding="utf-8"))
     ref = {v["verse_key"]: v for v in json.load(io.open(os.path.join(CACHE, "versets-%d.json" % d["n"]), encoding="utf-8"))["verses"]}
     for v in d["versets"]:

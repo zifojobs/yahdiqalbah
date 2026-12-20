@@ -60,3 +60,36 @@ body.sans-fr .fr{display:none}
 .tour i{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--or)}
 @media (max-width:380px){ .groupe button{padding:.55rem .55rem;font-size:.78rem} .rang{gap:.4rem} }
 @media (prefers-reduced-motion:reduce){ *{transition:none!important} html{scroll-behavior:auto} }
+
+/* ---------- vue mushaf : pages de Médine (15 lignes), polices QPC V2 chargées par page ---------- */
+@font-face{font-family:'yq-sourates';src:url(polices/sura_names.woff2) format('woff2');font-display:block}
+.mushaf{display:none}
+body.vue-mushaf .mushaf{display:block}
+body.vue-mushaf #versets{display:none}
+.page{background:#FBF5E6;border-radius:.3rem;box-shadow:0 1px 0 var(--line),0 10px 28px -18px rgba(13,11,7,.45);padding:.7rem clamp(.45rem,2.4vw,1rem) .55rem;margin:0 auto 1.3rem;max-width:640px}
+.page-tete{display:flex;justify-content:flex-start;font-family:var(--ar);color:var(--or-sombre);font-size:.95rem;line-height:1.6;padding:0 .3rem .25rem;direction:rtl}
+.cadre{border:2px solid var(--or-sombre);padding:3px;border-radius:2px}
+.cadre .texte{border:1px solid rgba(138,112,56,.55);padding:clamp(.5rem,2.5vw,1rem) clamp(.35rem,1.8vw,.8rem)}
+.texte{color:var(--encre);line-height:1.95;font-size:20px}
+.ligne{display:flex;justify-content:space-between;align-items:baseline;white-space:nowrap;min-height:1.95em}
+.ligne.courte,.page.ouverture .ligne{justify-content:center;gap:.25em}
+.texte.mesure .ligne{display:inline-flex;justify-content:flex-start;gap:0}
+.texte.mesure .ligne:not(:last-child){margin-inline-end:100vw}
+.ligne span{cursor:default;border-radius:.18em;padding:0 .02em;transition:background-color .12s,box-shadow .12s}
+.ligne .mot,.ligne .fin,.ligne .autre{cursor:pointer}
+.ligne .autre{opacity:.38}
+.ligne .mot.cur{background:#F6DC86;box-shadow:0 0 0 .06em #E2B93B,inset 0 -.08em 0 #E2B93B}
+.ligne.bandeau{justify-content:center;align-items:center;margin:.15em 0}
+.nom-sourate{font-family:'yq-sourates';font-size:1.35em;line-height:1.3;color:var(--encre);border:2px solid var(--or-sombre);outline:1px solid rgba(138,112,56,.55);outline-offset:3px;background:linear-gradient(#F3EAD2,#EBDDBB);padding:0 1.4em;border-radius:2px;width:86%;text-align:center}
+.ligne.basmala{justify-content:center;gap:.15em}
+.page-num{text-align:center;font-family:var(--ar);color:var(--or-sombre);font-size:1rem;margin-top:.35rem}
+
+/* carte du verset courant (traduction) au-dessus des commandes, en vue mushaf */
+.carte{display:none;max-width:760px;margin:0 auto .35rem;background:#FBF5E6;color:var(--encre);border-radius:.8rem;padding:.5rem .8rem;font-family:var(--serif);font-size:1.02rem;line-height:1.3;max-height:5.4em;overflow:auto}
+.carte b{font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#8A1C10;margin-inline-end:.5rem}
+body.vue-mushaf:not(.sans-fr) .carte.on{display:block}
+body.vue-mushaf{padding-bottom:calc(var(--barre) + 6rem + env(safe-area-inset-bottom))}
+body.vue-mushaf .titre .ar{display:none}
+.vue{flex:none;background:#fff8e8;border:1px solid var(--line);border-radius:.7rem;padding:.6rem .8rem;font-size:.85rem;font-weight:600;color:var(--or-sombre);cursor:pointer}
+.vue[aria-pressed="true"]{background:var(--or-sombre);border-color:var(--or-sombre);color:var(--creme)}
+@media (max-width:380px){ .choix label{display:none} }
