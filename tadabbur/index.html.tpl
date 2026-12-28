@@ -97,6 +97,7 @@ footer .fnote{max-width:62ch;margin:.8rem auto 0}
     <a href="/noms/">Les 99 Noms</a>
     <a href="/seerah/">La Seerah</a>
     <a href="/tadabbur/" aria-current="page">Tadabbur</a>
+    <a href="/themes/">Thèmes</a>
     <a href="/podcast/">Le Podcast</a>
     <a href="/participer/" class="btn-or">Participer</a>
   </nav>
@@ -109,7 +110,7 @@ footer .fnote{max-width:62ch;margin:.8rem auto 0}
   <p class="ha" lang="ar" dir="rtl">تَدَبُّر</p>
   <h1>Un verset, et ce qu'il change aujourd'hui</h1>
   <p class="sub">Le tadabbur, ce n'est pas lire le Coran. C'est le laisser descendre jusque dans la journée ordinaire — le travail, la fatigue, la reconnaissance qu'on oublie de dire.</p>
-  <span class="ep-badge">14 versets médités</span>
+  <span class="ep-badge">15 versets médités</span>
 </header>
 
 <div class="intro">
@@ -215,6 +216,12 @@ footer .fnote{max-width:62ch;margin:.8rem auto 0}
     <p class="card-ar" lang="ar" dir="rtl">@@S:10:57:7:11@@</p>
     <p>Le verset commence par « les gens » et finit sur « les croyants ». Entre les deux, la distance d'une ordonnance à un traitement suivi.</p>
   </a>
+  <a class="episode-card" href="/tadabbur/015/">
+    <span class="episode-num">Verset 15 &middot; Sourate Yûsuf, 12 : 20</span>
+    <h3>Ils tenaient un trésor</h3>
+    <p class="card-ar" lang="ar" dir="rtl">@@S:12:20:0:5@@</p>
+    <p>Au bord d'un puits, des gens comptent quelques pièces : c'est le prix qu'ils donnent à un prophète. Et le mot qui les décrit n'existe nulle part ailleurs dans le Coran.</p>
+  </a>
 </div>
 
 <div class="next-ep"><p>Un verset paraît quand il est médité et vérifié — jamais avant.</p></div>
@@ -263,6 +270,7 @@ requestAnimationFrame(draw);
         <li><a href="/noms/">Les 99 Noms d’Allah</a></li>
         <li><a href="/seerah/">La Vie du Prophète ﷺ</a></li>
         <li><a href="/tadabbur/">Tadabbur</a></li>
+        <li><a href="/themes/">Les thèmes du Coran</a></li>
         <li><a href="/podcast/">Le Coran, aayah par aayah</a></li>
       </ul>
     </div>

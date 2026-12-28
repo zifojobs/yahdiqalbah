@@ -113,4 +113,14 @@ page("014",
      h1="L'ordonnance dans la poche",
      ref="Sourate Yûnus, 10 : 57",
      kicker="Tadabbur · Verset 14",
-     corps=corps("014"), prev="013", nxt=None)
+     corps=corps("014"), prev="013", nxt="015")
+
+page("015",
+     titre="Ils tenaient un trésor — Sourate Yûsuf 12 : 20 — Tadabbur",
+     desc="Un prophète vendu pour quelques pièces. Méditation sur Yûsuf 12 : 20 : le prix que les gens posent sur une personne, et ce qu'elle vaut auprès d'Allah.",
+     og_desc="Ils le vendirent pour quelques pièces. Le prix parlait des vendeurs, pas de lui.",
+     sourate="@@CH:12@@",
+     h1="Ils tenaient un trésor",
+     ref="Sourate Yûsuf, 12 : 20",
+     kicker="Tadabbur · Verset 15",
+     corps=corps("015"), prev="014", nxt=None)
